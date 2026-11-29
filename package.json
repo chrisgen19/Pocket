@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:deploy": "next build && prisma migrate deploy",
     "start": "next start",
     "lint": "biome check .",
     "format": "biome format --write .",
